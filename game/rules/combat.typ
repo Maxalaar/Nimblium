@@ -92,8 +92,6 @@
 #section("Cover and hiding")[
   Obstacles between you and a ranged attacker give you #kw_cover or #kw_full_cover, and let
   you #kw_hide.
-
-  #rule[Hiding][Most creatures won't hunt a hidden hero while other dangers remain.]
 ]
 
 #section("Dying and Wounds")[
@@ -194,6 +192,9 @@ page (user ruling 2026-11-28), not under each section.
 
 house-rule: Long range (user ruling 2026-11-28): a ranged attack reaches up to twice its Range
 with 1 Disadvantage (book: 1 Disadvantage for each 2 more spaces, up to 3 times).
+
+interpretation: No rule on how creatures treat a hidden hero (user ruling 2026-11-28): the GM
+plays them, so a rule like "most creatures won't hunt a hidden hero" is a judgment, not a rule.
 
 house-rule: No improvised weapon rule (user ruling 2026-11-28): the GM decides what a chair or a
 rock does.
