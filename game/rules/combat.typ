@@ -108,8 +108,11 @@
   Your #defense is your #DEX, plus the bonus of your armor and of your shield. Their bonus
   grows with your level, as their cards show.
 
-  #rule[Proficiency][You can wear only the armor, and hold only the shields, your class sheet
-  lists.]
+  #rule[Weights][Armor comes in 4 weights, from the lightest to the heaviest, Cloth, Light,
+  Medium and Heavy. Armor of the same weight is the same armor.]
+
+  #rule[Proficiency][Your class sheet names the heaviest armor you can wear, and you can also
+  wear every lighter one. You can hold a shield only if your class sheet says so.]
 ]
 
 #section("Adversaries")[
@@ -197,8 +200,9 @@ rock does.
 
 changelog: Unarmed strikes deal 1d4+STR.
 
-house-rule: Class sheets list every armor the class is proficient with (Cloth, Leather, Mail,
-Plate, shields), and you can't wear the others (book: without proficiency, Defend costs 1 more
+house-rule: Armor is named by weight, Cloth, Light, Medium and Heavy (user ruling 2026-11-28;
+book: Cloth, Leather, Mail, Plate). Class sheets name the heaviest armor the class is proficient
+with, which includes every lighter one, and whether it holds shields; you can't wear the others (book: without proficiency, Defend costs 1 more
 action, Core Rules p.33). Defense is DEX + armor + shield, and armor and shields grow
 with your level (game/items/armor/).
 

@@ -18,6 +18,8 @@ A reviewed card ends with a notes block holding `review: style=<date> changelog=
   italics and links to that card in the book export. For a plural or another form, give the
   text shown: `#card_ref("Shadow", "Shadows")`. `check_terms.py` reports card names typed
   as plain text; a word that only looks like a card name goes in its `REF_EXCEPTIONS`.
+- **Lists**: in a list separated by commas, every item takes the same case as the first. A card
+  name always keeps its capital ("Medium, Shield", not "Medium, shields").
 - No flavor text mixed into rules text. Flavor goes in the card's `flavor` field, rendered in
   italics below the rules (spells only for now).
 

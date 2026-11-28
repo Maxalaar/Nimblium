@@ -16,10 +16,10 @@ to a card, add or complete a line here.
   them on a level up): a new level only adds new choices. No card, and no Retrain activity
   during downtime.
 - **Rank replaces KEY** (user ruling 2026-11-28). RANK is 2 at level 1 and increases by 1 at
-  levels 5, 9, 13 and 17, the curve of a Key Stat raised as far as it goes. Cards that said KEY
-  say RANK, with the same values. KEY (one of the class's 2 Key Stats) rewarded putting every
-  point in one stat; RANK only depends on the level. Class sheets name no Key Stats, their box
-  above the level table shows RANK, and the hero sheet has a Rank box (where Initiative was) and
+  levels 4, 8, 12, 16 and 20 (every multiple of 4), close to the curve of a Key Stat raised as
+  far as it goes (7 at level 20 instead of 6). Cards that said KEY say RANK. KEY (one of the class's 2 Key Stats) rewarded putting every
+  point in one stat; RANK only depends on the level. Class sheets name no Key Stats, their level
+  table has a Rank column, and the hero sheet has a Rank box (where Initiative was) and
   no KEY ticks. (`game/rules/adventure.typ`, Leveling up)
 - **No Initiative** (user ruling 2026-11-28). Each round, the heroes take their turns first, in
   the order they choose, then the creatures. Every hero starts a fight with 3 actions (book:
@@ -177,14 +177,14 @@ to a card, add or complete a line here.
 - **Hands.** A hero has 2 hands. Each item card says how many hands it takes (One-Handed,
   Two-Handed); a Two-Handed weapon takes both hands, even when you don't attack with it (book:
   it can be held in 1 hand). (`game/rules/combat.typ`, Hands)
-- **Armor.** One card per category (Cloth, Leather, Mail, Plate) and one Shield, whose bonus
+- **Armor.** One card per weight (Cloth, Light, Medium, Heavy; book: Cloth, Leather, Mail, Plate) and one Shield, whose bonus
   grows with your level: the book's 4 tiers (bought with gold) become levels 1, 5, 10 and 15.
-  Defense is DEX + armor + shield (Mail: DEX adds at most 2; Plate: DEX doesn't add). Mail
-  needs 2 STR and Plate 3 (Heavy: you can't wear it below); the other requirements are
+  Defense is DEX + armor + shield (Medium: DEX adds at most 2; Heavy: DEX doesn't add). Medium
+  needs 2 STR and Heavy 3 (Bulky: you can't wear it below); the other requirements are
   dropped. Armor takes 2 slots, worn or not. You wear 1 armor at a time and only 1 shield adds to
   Defense (written on the cards). (`game/items/armor/`)
-- **Armor proficiency**: class sheets list every armor the class is proficient with, lighter
-  ones included (book: the heaviest only), and you can't wear or hold the others (book: Defend
+- **Armor proficiency** (user ruling 2026-11-28): class sheets name the heaviest armor the class
+  is proficient with, and it can wear every lighter one too ("Medium, Shield"), and you can't wear or hold the others (book: Defend
   costs 1 more action without proficiency). The Berserker and the Zephyr wear none, as in the
   book. (`game/rules/combat.typ`)
 - **Charges.** Potions and wands have charges (CHRG) that all come back after a Safe Rest
@@ -208,7 +208,8 @@ to a card, add or complete a line here.
   focus, which is never defined). *Aura of Refuge* makes a held shield count as a free hand
   for casting (book: shields count as your focus). (`game/rules/magic.typ`)
 - **Magic items.** You carry at most 2 magic items, 3 from level 5, 4 from level 10, 5 from
-  level 15 (book: no limit), as the box at the top of each class sheet says; wands are not
+  level 15 and 6 at level 20 (book: no limit; user ruling 2026-11-28: level 20 gains 1 RANK and
+  1 magic item), as the Max magic items column of each class sheet says; wands are not
   magic items. Rarity becomes LVL: Uncommon 1, Rare 5, Very
   Rare 10, Legendary 15. Items whose power varies with rarity (Many Hands, Animosity,
   Slaying) grow with your level instead. Weapon enchantments are cards put with a weapon card.
@@ -232,8 +233,9 @@ to a card, add or complete a line here.
   10 skill points at level 1, then gains 1 stat point and 2 skill points at every level. Unspent points are kept, and points never move. A check with a skill adds the stat
   and the skill (book: the skill already includes its stat). No stat arrays, no Secondary
   Stats, no stat increases at set levels on the class sheets (a box above their level
-  table gives what every level brings: 10+Vitality HP, 5 stat points, 10 skill points and 2
-  magic items at level 1, then +Vitality HP, +1, +2, and +1 magic item at levels 5, 10, 15). The box shows RANK too (see Rank).
+  table gives what every level brings: 10+Vitality HP, 5 stat points and 10 skill points at
+  level 1, then +Vitality HP, +1 and +2; the level table has a Rank and a Max magic items
+  column).
   (`game/rules/adventure.typ`, `game/hero_sheet.typ`)
 - **No Hit Dice, no Field Rest.** Vitality (the class's value + STR; the classes
   built on STR have 1 less than their old Hit Die value) replaces the Hit Die, gives the

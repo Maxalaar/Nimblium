@@ -168,6 +168,9 @@ def folder_title(folder: Path, cards) -> str:
     return " ".join(w if i and w in small else w.capitalize() for i, w in enumerate(words))
 
 
+ARMOR_ORDER = ["cloth_armor", "light_armor", "medium_armor", "heavy_armor", "shield"]
+
+
 def cards_in(folder: Path, recursive: bool = False):
     files = folder.rglob("*.typ") if recursive else folder.glob("*.typ")
     return sorted(p for p in files if is_card(p))
@@ -221,7 +224,10 @@ def catalog():
     item_families = [("Melee weapons", items / "weapons" / "melee"), ("Ranged weapons", items / "weapons" / "ranged"),
                      ("Armor", items / "armor"), ("Gear", items / "gear"), ("Magic items", items / "magic")]
     for i, (title, folder) in enumerate(item_families):
-        cards(([(1, "Items")] if i == 0 else []) + [(2, title)], cards_in(folder, recursive=True))
+        found = cards_in(folder, recursive=True)
+        if title == "Armor":  # from the lightest to the heaviest, then the shield
+            found = sorted(found, key=lambda p: ARMOR_ORDER.index(p.stem) if p.stem in ARMOR_ORDER else len(ARMOR_ORDER))
+        cards(([(1, "Items")] if i == 0 else []) + [(2, title)], found)
 
     for i, family in enumerate(sorted(d for d in (game / "creatures").iterdir() if d.is_dir())):
         cards(([(1, "Creatures")] if i == 0 else []) + [(2, family.name.capitalize())], cards_in(family, recursive=True))

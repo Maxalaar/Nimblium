@@ -11,7 +11,7 @@
   description: [A patient tracker who chooses its prey and never lets it go. The Hunter marks a single target and hunts it down, from afar or up close, with traps and precise shots. You read the battlefield, pick the most dangerous enemy and wear it down until it falls.],
   info: (
     ("Vitality", [5 + #STR]),
-    ("Armor", [Cloth, leather]),
+    ("Armor", [#card_ref("Light Armor", "Light")]),
   ),
   levels: (
     (n, [#card_ref("Hunter's Mark"). #card_ref("Forager").]),

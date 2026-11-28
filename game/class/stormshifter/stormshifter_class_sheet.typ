@@ -9,7 +9,7 @@
   description: [A druid of beasts and storms. The Stormshifter shifts between fearsome animal forms and the raw power of lightning and wind. You adapt to every fight, tearing through enemies as a beast one moment and calling down the storm the next.],
   info: (
     ("Vitality", [5 + #STR]),
-    ("Armor", [Cloth, leather]),
+    ("Armor", [#card_ref("Light Armor", "Light")]),
   ),
   levels: (
     (none, [Lightning and Wind cantrips. #card_ref("Beastshift"), #card_ref("Harmless Beast"). #card_ref("Fearsome Beast").]),

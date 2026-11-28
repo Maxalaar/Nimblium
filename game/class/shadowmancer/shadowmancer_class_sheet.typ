@@ -11,7 +11,7 @@
   description: [A spellcaster bound by a pact with a dark Patron. The Shadowmancer commands a horde of expendable shadows and steals power to cast forbidden spells. You overwhelm your enemies with numbers and dark magic, but every gift from your Patron has a price.],
   info: (
     ("Vitality", [5 + #STR]),
-    ("Armor", [Cloth]),
+    ("Armor", [#card_ref("Cloth Armor", "Cloth")]),
   ),
   levels: (
     (n, [#card_ref("Shadow Blast"), #card_ref("Summon Shadow"), #card_ref("Command Shadows") and the #card_ref("Shadow").]),

@@ -9,7 +9,7 @@
   description: [A master of fire, ice and lightning who bends the elements to their will. The Mage stays back and shapes the fight with powerful spells, from a single deadly bolt to storms that sweep the battlefield. You are fragile, so every turn is a choice, and the right spell at the right moment can turn the whole battle.],
   info: (
     ("Vitality", [4 + #STR]),
-    ("Armor", [Cloth]),
+    ("Armor", [#card_ref("Cloth Armor", "Cloth")]),
   ),
   levels: (
     (none, [Fire, Ice and Lightning cantrips.]),

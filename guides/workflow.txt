@@ -33,9 +33,11 @@ How we work: sources, organization, checks, tracking.
 
 ## Class sheet (`game/class/<name>/<name>_class_sheet.typ`)
 
-One A4 page per class, made with `templates/class_sheet.typ`: starting information on one line (Vitality,
-armor; not the weapons (no weapon proficiency) nor the starting equipment), the table of levels 1 to 20
-(what you gain at each level, max spell tier) and, at the bottom, the subclasses by level and
+One A4 page per class, made with `templates/class_sheet.typ`: under the header, a small gray box, centered,
+with Difficulty, Vitality and armor on one line (not the weapons, no weapon proficiency, nor
+the starting equipment), then under a thin rule the HP, stat points and skill points of level 1
+and of the next levels; the table of levels 1 to 20
+(max spell tier, Rank, max magic items, what you gain at each level) and, at the bottom, the subclasses by level and
 the lists of options. It replaces cards that would only list choices by level. No repetition:
 a rule already on a card is not repeated, the sheet names the card (`#card_ref`). Sheets
 done: Berserker, Cheat, Commander, Hunter, Mage, Oathsworn, Shadowmancer, Shepherd,

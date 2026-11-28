@@ -6,18 +6,11 @@
 
 #import "creat_frame.typ": icon_image, ink, hair
 #import "/templates/style.typ": reminder_color
-#import "/templates/table.typ": game_table
+#import "/templates/table.typ": game_table, table_label
 #import "/templates/version.typ": version_stamp
 #import "/templates/codex_marks.typ": codex_entries, page_footer
 
 #let sheet_tracking = 2pt
-
-// Small capitals label above a value, as on the cards' stat row.
-#let info_cell(label, value) = stack(
-  spacing: 1.2mm,
-  text(size: 6.5pt, tracking: 1.2pt, fill: reminder_color, upper(label)),
-  text(size: 9.5pt, value),
-)
 
 #let section_title(body) = {
   v(5mm, weak: true)
@@ -46,7 +39,7 @@
 }
 
 // Difficulty: 1 to 3 stars and a word.
-#let difficulty_value(n) = box(inset: (top: 0.6mm), range(3).map(i => star(i < n)).join(h(0.8mm)))
+#let difficulty_value(n) = box(range(3).map(i => star(i < n)).join(h(0.8mm)))
 
 // A subclass that isn't open to everyone at level 3 (the GM unlocks it): a padlock before
 // its title.
@@ -67,59 +60,67 @@
   // Header: icon, name, and under the name how the class plays (gray italics), or its old
   // one-sentence intro.
   let new_layout = description != none or difficulty != none
+  let step(body) = text(size: 6.5pt, tracking: 1.2pt, weight: "bold", fill: reminder_color, upper(body))
+  let facts = if difficulty != none { (("Difficulty", difficulty_value(difficulty)),) + info } else { info }
+  let facts_line = grid(columns: facts.len(), column-gutter: 7mm, align: horizon,
+    ..facts.map(((l, v)) => grid(columns: 2, column-gutter: 2.2mm, align: horizon, step(l), v)))
   grid(columns: (auto, 1fr), column-gutter: 6mm, align: horizon,
-    if icon != none { icon_image(icon, if new_layout { 24mm } else { 16mm }) },
+    if icon != none { icon_image(icon, if new_layout { 26mm } else { 16mm }) },
     stack(spacing: 1.8mm,
       text(size: 24pt, tracking: 6pt, upper(name)),
       if description != none {
         par(justify: true, leading: 0.6em, text(size: 9.5pt, style: "italic", fill: reminder_color, description))
       } else if intro != none { text(size: 9pt, style: "italic", fill: reminder_color, intro) }),
   )
-  v(2.5mm)
+  v(1.5mm)
 
-  // Information strip, on one line: Difficulty first when the sheet gives it.
-  let facts = if difficulty != none { (("Difficulty", difficulty_value(difficulty)),) + info } else { info }
-  grid(columns: (auto,) * facts.len(), column-gutter: 1fr,
-    ..facts.map(((l, v)) => info_cell(l, v)))
+  // The class panel, one gray block, centered: the class's facts on one line (Difficulty first,
+  // then Vitality and Armor, each small-capitals label before its value), then what every level
+  // gives, the same for every class, one row for level 1 and one for the others.
+  let head(body) = text(size: 6pt, tracking: 1.2pt, fill: reminder_color, upper(body))
+  let progression = table(
+    columns: (auto, 30mm, 30mm, 30mm), align: (left + horizon,) + (center + horizon,) * 3,
+    stroke: none, inset: (x: 2mm, y: 1mm),
+    [], head[HP], head[Stat points], head[Skill points],
+    step[Level 1], [10 + Vitality], [5], [10],
+    step[Levels 2–20], [+Vitality], [+1], [+2],
+  )
+  // The rule between the two parts is as wide as the wider one, so the block stays compact.
+  context {
+    let w = calc.max(measure(facts_line).width, measure(progression).width)
+    align(center, block(fill: luma(244), radius: 2mm, inset: (x: 6mm, y: 2.4mm), stack(
+      align(center, facts_line),
+      v(2mm), line(length: w, stroke: 0.5pt + luma(210)), v(1mm),
+      align(center, progression))))
+  }
   if resource != none {
     v(3mm)
     block(width: 100%, inset: (x: 3mm, y: 2.2mm), stroke: hair + ink, radius: 1.5mm, resource)
   }
-
-  // Level table. Every row shows the HP, stat points and skill points the level gives, then its
-  // features.
   v(if new_layout { 2.5mm } else { 6mm })
 
-  // What every level gives, the same for every class: a small table on a light gray background
-  // above the level table, one row for level 1 and one for the others.
-  {
-    let head(body) = text(size: 6pt, tracking: 1.2pt, fill: reminder_color, upper(body))
-    let step(body) = text(size: 6.5pt, tracking: 1.2pt, weight: "bold", fill: reminder_color, upper(body))
-    block(width: 100%, fill: luma(244), radius: 2mm, inset: (x: 3mm, y: 1.4mm), table(
-      columns: (auto, 1fr, 0.8fr, 0.8fr, 1.4fr, 1.4fr), align: (left + horizon,) + (center + horizon,) * 5,
-      stroke: none, inset: (x: 1.5mm, y: 0.8mm),
-      [], head[HP], head[Stat points], head[Skill points], head[Rank], head[Magic items],
-      step[Level 1], [10 + Vitality], [5], [10], [2], [2],
-      step[Levels 2–20], [+Vitality], [+1], [+2], [+1 at levels 5, 9, 13, 17], [+1 at levels 5, 10, 15],
-    ))
-    v(2mm)
-  }
-
-  // The Tier column only shows for spellcasting classes.
+  // Level table: Lvl, Tier (only for spellcasting classes), then the RANK and the magic items you
+  // carry, the same for every class (game/rules/adventure.typ, Leveling up), then the features.
+  // In the Tier, Rank and Max magic items columns, a value is in bold at the level it goes up, gray after.
+  let rank_at(l) = 2 + calc.div-euclid(l, 4)
+  let items_at(l) = 2 + calc.div-euclid(l, 5)
+  let column_cell(value, previous) = if value == none { minor[—] }
+    else if value != previous { text(weight: "bold", str(value)) } else { minor(str(value)) }
   let casts = levels.any(((tier, _)) => tier != none)
-  let headers = ("Lvl",) + if casts { ("Tier",) } else { () } + ("You gain",)
+  let headers = ("Lvl",) + if casts { ("Tier",) } else { () } + ("Rank", table_label[Max\ magic\ items], "You gain")
   game_table(
-    columns: (9mm,) + if casts { (11mm,) } else { () } + (1fr,),
+    columns: (9mm,) + if casts { (11mm,) } else { () } + (13mm, 15mm, 1fr),
     align: (center + horizon,) * (headers.len() - 1) + (left + horizon,),
     inset: (x: 2mm, y: if new_layout { 1.7mm } else { 2.3mm }),
     header: headers,
-    // A tier that goes up is in bold; the others are gray.
     ..levels.enumerate().map(((i, (tier, features))) => {
-      let previous = if i == 0 { none } else { levels.at(i - 1).at(0) }
-      let tier_cell = if tier == none { minor[—] } else if tier != previous { text(weight: "bold", str(tier)) } else { minor(str(tier)) }
+      let l = i + 1
+      let previous_tier = if i == 0 { none } else { levels.at(i - 1).at(0) }
       (
-        text(weight: "bold", str(i + 1)),
-        ..if casts { (tier_cell,) },
+        text(weight: "bold", str(l)),
+        ..if casts { (column_cell(tier, previous_tier),) },
+        column_cell(rank_at(l), if l == 1 { none } else { rank_at(l - 1) }),
+        column_cell(items_at(l), if l == 1 { none } else { items_at(l - 1) }),
         if features == [] { minor[—] } else { features },
       )
     }).flatten(),

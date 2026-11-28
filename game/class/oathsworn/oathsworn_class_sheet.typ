@@ -11,7 +11,7 @@
   description: [A faithful guardian sworn to protect the weak. The Oathsworn stands between their allies and danger, takes the blows meant for others and answers with radiant judgment. You are the shield of the party, and the enemies who strike your friends will regret it.],
   info: (
     ("Vitality", [6 + #STR]),
-    ("Armor", [Cloth, leather, mail, plate, shields]),
+    ("Armor", [#card_ref("Heavy Armor", "Heavy"), #card_ref("Shield")]),
   ),
   levels: (
     (n, [#card_ref("Radiant Judgment"). #card_ref("Lay on Hands").]),

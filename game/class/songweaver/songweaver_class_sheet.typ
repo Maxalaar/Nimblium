@@ -9,7 +9,7 @@
   description: [An inspiring bard with a sharp tongue and a crowd of friends. The Songweaver lifts the spirits of their allies, mocks their enemies into mistakes and always has a song for the moment. You shine on every roll at the table, turning near misses into triumphs.],
   info: (
     ("Vitality", [5 + #STR]),
-    ("Armor", [Cloth, leather]),
+    ("Armor", [#card_ref("Light Armor", "Light")]),
   ),
   levels: (
     (none, [Wind cantrips. #card_ref("Vicious Mockery"). #card_ref("Inspiration"), #card_ref("Songweaver's Inspiration").]),

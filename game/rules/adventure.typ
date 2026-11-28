@@ -138,7 +138,7 @@
   #rule[Stat and skill points][Raising a stat or a skill by 1 costs as many points as its new
   value. Unspent points are kept.]
 
-  #rule[#RANK][Your #RANK is 2 at level 1, and increases by 1 at levels 5, 9, 13 and 17. Cards
+  #rule[#RANK][Your #RANK is 2 at level 1, and increases by 1 at levels 4, 8, 12, 16 and 20. Cards
   use it to grow with your level.]
 ]
 ]
@@ -218,9 +218,9 @@ have no maximum (book: stats from an array, at most +5; skills start at their st
 changelog; was +12). Raising one by 1 costs its new value in points, so a high value grows
 slowly. A hero has 5 stat points and 10 skill points at level 1 (5 buys +2, +1, +1, +0, the book's
 Balanced array; no +3 or +2/+2 at the start), then gains 1 stat point and 2 skill points at
-every level. A box above the class sheets' level table gives the HP, stat points, skill points and magic
-items of level 1 and of the next levels, so leveling up needs only the class sheet. The number
-of magic items you carry is only there, not on this page (user ruling 2026-11-28). A check
+every level. A box above the class sheets' level table gives the HP, stat points and skill points of level
+1 and of the next levels, and the level table has a Rank and a Max magic items column, so leveling up needs only the class sheet. The number of magic items
+you carry is only there, not on this page (user ruling 2026-11-28). A check
 with a skill adds the stat and the skill. This replaces the arrays, the class stat increases
 (+1 Key Stat at levels 4, 8, 12, 16, +1 Secondary Stat at 5, 9, 13, 17, +1 to any 2 at 20) and
 the Secondary Stats. Points never move, and unspent points are kept (book: 4 skill points at
@@ -228,10 +228,11 @@ creation, 1 per level, and you may move 1 point). The Stats rule (update what us
 stat) is left out: it goes without saying.
 
 house-rule: Rank replaces the Key Stats (user ruling 2026-11-28): RANK is 2 at level 1 and
-increases by 1 at levels 5, 9, 13 and 17, the same curve as a Key Stat raised as far as it goes.
-Cards that said KEY say RANK (DC 10+RANK, 1d8+RANK HP...), so their values don't change. KEY
-rewarded putting every point in one stat; RANK only depends on your level. Class sheets name no
-Key Stats, and their box above the level table shows RANK (book: KEY is one of the class's Key
+increases by 1 at levels 4, 8, 12, 16 and 20 (every multiple of 4, so the first step comes early
+and level 20 gains something), about the curve of a Key Stat raised as far as it goes, with 7 at
+level 20. Cards that said KEY say RANK (DC 10+RANK, 1d8+RANK HP...). KEY rewarded putting every
+point in one stat; RANK only depends on your level. Class sheets name no Key Stats, and their
+level table has a Rank column (book: KEY is one of the class's Key
 Stats, which the class raises at levels 4, 8, 12, 16).
 
 interpretation: Starting equipment and gold are left out (user ruling 2026-11-26).

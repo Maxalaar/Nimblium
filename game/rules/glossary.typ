@@ -67,7 +67,7 @@
     [#DEX], [Dexterity, one of your 4 stats.],
     [#INT], [Intelligence, one of your 4 stats.],
     [#WIL], [Willpower, one of your 4 stats.],
-    [#RANK], [Your rank, 2 at level 1 and 1 more at levels 5, 9, 13 and 17.],
+    [#RANK], [Your rank, 2 at level 1 and 1 more at levels 4, 8, 12, 16 and 20.],
     [#LVL], [Your level.],
     [#HP], [Hit points.],
     [DC], [The number a check must beat to succeed.],
@@ -113,8 +113,8 @@
   #sheet_values(
     [Slots used], [Sum of SLOT, out of 10 + #STR], [Add up the SLOT of every item you carry.
     Your maximum is 10 plus your #STR.],
-    [Magic items], [2, + 1 at levels 5, 10 and 15], [The magic items you carry, out of the
-    number your class sheet gives for your level.],
+    [Magic items], [2, + 1 at levels 5, 10, 15 and 20], [The magic items you carry, out of the
+    number in the Max magic items column of your class sheet.],
     [Armor, #card_ref("Shield")], none_formula, [The armor and the shield you wear, if any.],
     [Items], [SLOT of each item], [Each item you carry, with its SLOT.],
   )
@@ -132,7 +132,7 @@
     combat ends.],
     [#defense], [#DEX + armor #def_label + shield #def_label], [Your #DEX, plus the #def_label
     of the armor and of the shield you wear.],
-    [Rank], [2, +1 at levels 5, 9, 13, 17], [Raise it when you reach one of these levels. Cards
+    [Rank], [2, +1 at levels 4, 8, 12, 16, 20], [The Rank column of your class sheet gives it. Cards
     write it #RANK.],
     [Speed], [6], [How many spaces you move. Some cards change it.],
     [Mana], [Your mana pool card], [Its max is on your class's mana pool card. Spend it on

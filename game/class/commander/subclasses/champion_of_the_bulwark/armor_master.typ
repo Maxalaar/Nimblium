@@ -4,7 +4,7 @@
     name: "Armor Master",
     type: ("Ability", "Commander", "Champion of the Bulwark"),
     blocks: (
-      (kind: "passive", effect: [You can wear plate armor.]),
+      (kind: "passive", effect: [You can wear #card_ref("Heavy Armor").]),
     ),
 )
 

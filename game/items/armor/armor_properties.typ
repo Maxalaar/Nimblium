@@ -11,8 +11,8 @@
 #let armor_bonus = (kind: "passive", effect: [While you wear it, add the bonus shown in Levels to your #defense. You can wear only 1 armor at a time.])
 #let shield_bonus = (kind: "passive", effect: [While you hold it, add the bonus shown in Levels to your #defense. Only 1 shield adds to it.])
 
-// Mail: DEX counts, up to a limit. Plate: DEX doesn't count.
+// Medium: DEX counts, up to a limit. Heavy: DEX doesn't count.
 #let armor_max_dex(n) = (kind: "passive", name: "Stiff", effect: [While you wear it, your #DEX adds at most #n to your #defense.])
 #let armor_no_dex = (kind: "passive", name: "Rigid", effect: [While you wear it, your #DEX doesn't add to your #defense.])
-// The book's "Req. n STR".
-#let armor_heavy(n) = (kind: "passive", name: "Heavy", effect: [You need at least #n #STR to wear it.])
+// The book's "Req. n STR". Named Bulky, since "Heavy" is now an armor weight.
+#let armor_heavy(n) = (kind: "passive", name: "Bulky", effect: [You need at least #n #STR to wear it.])
