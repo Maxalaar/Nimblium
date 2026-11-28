@@ -5,7 +5,7 @@
     type: ("Spell", "Radiant", "Tier 1"),
     cost: (actions(1), mana(1)),
     reach: "1",
-    effect: [A creature within Reach regains 1d8+#KEY #HP.
+    effect: [A creature within Reach regains 1d8+#RANK #HP.
 
     If you spend 5 or more mana on this spell, it also removes 1 Wound or 1 negative condition from the target.],
     upcast: (

@@ -96,11 +96,11 @@
     let head(body) = text(size: 6pt, tracking: 1.2pt, fill: reminder_color, upper(body))
     let step(body) = text(size: 6.5pt, tracking: 1.2pt, weight: "bold", fill: reminder_color, upper(body))
     block(width: 100%, fill: luma(244), radius: 2mm, inset: (x: 3mm, y: 1.4mm), table(
-      columns: (auto, 1fr, 1fr, 1fr, 1fr), align: (left + horizon,) + (center + horizon,) * 4,
+      columns: (auto, 1fr, 0.8fr, 0.8fr, 1.4fr, 1.4fr), align: (left + horizon,) + (center + horizon,) * 5,
       stroke: none, inset: (x: 1.5mm, y: 0.8mm),
-      [], head[HP], head[Stat points], head[Skill points], head[Magic items],
-      step[Level 1], [10 + Vitality], [5], [10], [2],
-      step[Levels 2–20], [+Vitality], [+1], [+2], [+1 at levels 5, 10, 15],
+      [], head[HP], head[Stat points], head[Skill points], head[Rank], head[Magic items],
+      step[Level 1], [10 + Vitality], [5], [10], [2], [2],
+      step[Levels 2–20], [+Vitality], [+1], [+2], [+1 at levels 5, 9, 13, 17], [+1 at levels 5, 10, 15],
     ))
     v(2mm)
   }

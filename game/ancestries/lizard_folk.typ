@@ -6,7 +6,7 @@
     blocks: (
       (kind: "passive", name: "Size", effect: [You are Small.]),
       (kind: "narrative", name: "Appearance", effect: [A small humanoid lizard with scales, a long snout and a thin tail that grows back when lost.]),
-      (kind: "active", name: "Regrowth", cost: (actions(1),), limitation: per_safe_rest(2), effect: [You regain #times(2, "(" + LVL + "+" + KEY + ")") #HP.]),
+      (kind: "active", name: "Regrowth", cost: (actions(1),), limitation: per_safe_rest(2), effect: [You regain #times(2, "(" + LVL + "+" + RANK + ")") #HP.]),
     ),
 )
 

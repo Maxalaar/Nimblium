@@ -109,8 +109,7 @@
   let height = calc.max(16mm, skills.len() * row)
   let cell(body) = box(width: 100%, height: height / skills.len(), inset: strip_inset, align(horizon, body))
   grid(columns: (17mm, 1fr), column-gutter: 1.8mm,
-    banded(stat, "stat_" + id, height: height, name_size: 9pt, value_size: 14,
-      corner: [#text(size: 5pt, tracking: 0.6pt, fill: reminder_color)[KEY] #h(0.3mm) #tick("key_" + id, size: 2.6mm)]),
+    banded(stat, "stat_" + id, height: height, name_size: 9pt, value_size: 14),
     block(width: 100%, height: height, radius: 1.5mm, clip: true, stack(
       ..skills.enumerate().map(((i, s)) => block(width: 100%, height: height / skills.len(),
         fill: if calc.even(i) { skill_strip } else { skill_strip_alt }, inset: strip_inset,
@@ -204,8 +203,8 @@
     // Right column.
     stack(spacing: 6mm,
       panel("Combat", {
-        // HP (temporary HP included), Defense, Speed.
-        grid(columns: (1fr, 18mm, 18mm), column-gutter: 2mm,
+        // HP (temporary HP included), Defense, Rank, Speed.
+        grid(columns: (1fr, 18mm, 18mm, 18mm), column-gutter: 2mm,
           block(width: 100%, height: 27mm, stroke: frame, radius: 1.5mm, clip: true, inset: (x: 2mm, top: 1.6mm), {
             grid(columns: (1fr, auto, 1fr), column-gutter: 1.5mm, row-gutter: 0.8mm, align: horizon,
               label[Current], [], label[Max],
@@ -219,6 +218,7 @@
               align(center + horizon, text(fill: dark, weight: "bold", size: 7pt, tracking: 1.5pt)[HIT POINTS])))
           }),
           banded("Defense", "defense", height: 27mm),
+          banded("Rank", "rank", height: 27mm),
           banded("Speed", "speed", height: 27mm),
         )
         v(2.5mm)

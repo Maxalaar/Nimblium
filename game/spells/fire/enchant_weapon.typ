@@ -13,8 +13,8 @@
     ),
     concentration: "1 min",
     reach: "8",
-    effect: [Enchant the weapon of a creature within Reach. The first time each turn that weapon hits, it deals #KEY additional damage. When it crits, the target becomes #kw_smoldering.],
-    upcast: [It deals #KEY more damage.],
+    effect: [Enchant the weapon of a creature within Reach. The first time each turn that weapon hits, it deals #RANK additional damage. When it crits, the target becomes #kw_smoldering.],
+    upcast: [It deals #RANK more damage.],
     reminder: (keywords.concentration, conditions.smoldering,)
 )
 

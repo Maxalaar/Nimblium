@@ -4,7 +4,7 @@
     name: "Song of Domination",
     type: ("Ability", "Songweaver", "Lyrical Weaponry"),
     blocks: (
-      (kind: "active", cost: (actions(2),), limitation: per_encounter(1), effect: [Each enemy within 6 spaces makes a #WIL check against #dc(10, stat: KEY). If it fails, you move it up to 6 spaces, and it can't move on its next turn. If it succeeds, you move it up to 3 spaces.]),
+      (kind: "active", cost: (actions(2),), limitation: per_encounter(1), effect: [Each enemy within 6 spaces makes a #WIL check against #dc(10, stat: RANK). If it fails, you move it up to 6 spaces, and it can't move on its next turn. If it succeeds, you move it up to 3 spaces.]),
     ),
 )
 

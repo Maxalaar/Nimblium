@@ -51,7 +51,7 @@ A reviewed card ends with a notes block holding `review: style=<date> changelog=
 - Costs and limits go on badges (`1 Action`, `1/Round`), never in the text: no "You can do
   this only once per turn" or "Once per round, ..." when the limit covers the whole ability.
   An ability with two limits shows both capsules, the shortest period first (turn, round,
-  encounter, Rest): `limitation: (per_turn(1), per_safe_rest(KEY))`. A spell puts its limit in `cost` (`cost: (mana(4), per_round(1))`), shown
+  encounter, Rest): `limitation: (per_turn(1), per_safe_rest(2))`. A spell puts its limit in `cost` (`cost: (mana(4), per_round(1))`), shown
   as a capsule above the effect. The text keeps a limit only when it covers one part of the
   effect (Warding Bond, Seething Storm, Alacrity's second use) or a Levels line.
 - **One passive block per trait**: the passives of one trait go in a single block, one sentence
@@ -59,7 +59,7 @@ A reviewed card ends with a notes block holding `review: style=<date> changelog=
   speed decreases by 1."). A choice (Size) and an active stay separate blocks.
   On an ancestry card, every block has a name.
 - **DC always written**: there is no default DC. Every check an effect calls for states its DC
-  on the card: "makes a #DEX check against #dc(10, stat: KEY)". Only checks with their own
+  on the card: "makes a #DEX check against #dc(10, stat: RANK)". Only checks with their own
   thresholds (On 9 or less...) or compared to something else don't need one.
 - **Wounds before death**: a change to the Wounds you can have is written "You can have 1 more
   Wound before you die." or "You can have 2 fewer Wounds before you die.", never "You die at 7
@@ -91,7 +91,7 @@ forms.
 |---|---|---|
 | Cost | `actions(2)`, `mana(3)`, `toth_charges(1)`, `wounds(1)`, `fury_dice_cost("X")` | `2 Actions` |
 | Limit | `per_turn(1)`, `per_round(1)`, `per_encounter(1)`, `per_safe_rest(WIL)` | `WIL/Safe Rest` |
-| Acronym | `#STR #DEX #INT #WIL #KEY #LVL #HP #TotH` | `WIL` |
+| Acronym | `#STR #DEX #INT #WIL #RANK #LVL #HP #TotH` | `WIL` |
 | Term | `#safe_rest #defense #speed #primary_die #thrill_of_the_hunt` | `Safe Rest` |
 | Keyword | `#kw_marked`, `#kw_raging`, `#kw_difficult_terrain`... | styled word |
 | Formula | `#times(WIL, "d8")`, `#times(2, DEX)`, `#dc(10)`, `#dc(10, stat: WIL)` | `WIL×d8`, `DC 10+WIL` |

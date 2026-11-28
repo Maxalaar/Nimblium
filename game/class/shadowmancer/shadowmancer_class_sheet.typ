@@ -10,7 +10,6 @@
   difficulty: 3,
   description: [A spellcaster bound by a pact with a dark Patron. The Shadowmancer commands a horde of expendable shadows and steals power to cast forbidden spells. You overwhelm your enemies with numbers and dark magic, but every gift from your Patron has a price.],
   info: (
-    ("Key stats", [#INT, #DEX]),
     ("Vitality", [5 + #STR]),
     ("Armor", [Cloth]),
   ),

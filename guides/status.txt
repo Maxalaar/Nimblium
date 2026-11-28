@@ -159,7 +159,7 @@ text is available, so no cards.
   languages. Double names with the same stats are one card (Plant-folk, Bull-folk, Construct-folk,
   Turtle-folk). Traits that used Hit Dice or saves were
   rewritten (Dwarf, Oozeling, Halfling, Fiendkin, Celestial). Balance pass done 2026-11-27
-  (fixed passives, KEY only on limited actives); waiting for playtest.
+  (fixed passives, RANK only on limited actives); waiting for playtest.
 
 ## Backgrounds (`game/backgrounds/`)
 

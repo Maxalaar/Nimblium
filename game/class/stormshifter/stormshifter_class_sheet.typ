@@ -8,7 +8,6 @@
   difficulty: 3,
   description: [A druid of beasts and storms. The Stormshifter shifts between fearsome animal forms and the raw power of lightning and wind. You adapt to every fight, tearing through enemies as a beast one moment and calling down the storm the next.],
   info: (
-    ("Key stats", [#WIL, #DEX]),
     ("Vitality", [5 + #STR]),
     ("Armor", [Cloth, leather]),
   ),

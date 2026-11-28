@@ -12,20 +12,18 @@
 ]
 
 #section("Stats")[
-  Each hero has 4 stats. Their class makes 2 of them Key Stats.
+  Each hero has 4 stats.
 
   #values(columns: (9mm, 1fr),
     [*#STR*], [Strength and toughness. A strong hero hits hard, carries a heavy load and
     endures many wounds.],
-    [*#DEX*], [Agility and reflexes. An agile hero dodges blows, acts early in a fight and
-    strikes with precision.],
+    [*#DEX*], [Agility and reflexes. An agile hero dodges blows and strikes with
+    precision.],
     [*#INT*], [Knowledge and reasoning. A clever hero understands magic, history and
     mechanisms, and solves problems.],
     [*#WIL*], [Willpower, intuition and presence. A strong-willed hero reads people, sways
     them and senses what others miss.],
   )
-
-  #rule[#KEY][When a rule says #KEY, use one of your Key Stats.]
 
   #rule("Stat dice")[A stat written before a die is the number of dice you roll. With 2 #WIL,
   #WIL d8 means 2d8.]
@@ -139,6 +137,9 @@
 
   #rule[Stat and skill points][Raising a stat or a skill by 1 costs as many points as its new
   value. Unspent points are kept.]
+
+  #rule[#RANK][Your #RANK is 2 at level 1, and increases by 1 at levels 5, 9, 13 and 17. Cards
+  use it to grow with your level.]
 ]
 ]
 
@@ -207,7 +208,7 @@ increase, the sheet tracks Speed, Size and Defense instead of height and weight)
 house-rule: Class choices never change: leveling up only adds new ones (guides/house_rules.txt).
 
 house-rule: Vitality replaces the Hit Die: the class's value plus STR (base 4 or 5
-for most classes, 4 to 7 for the classes with STR as a Key Stat, 1 less than their old Hit Die
+for most classes, 4 to 7 for the classes that were built on STR, 1 less than their old Hit Die
 to narrow the gap with casters). Max HP is 10 + LVL × Vitality, with no
 roll and no starting HP per class (the book: the class's starting HP, then roll the Hit Die
 with advantage or take the fixed value at each level). Within 4 HP of the book above level 1.
@@ -225,6 +226,13 @@ with a skill adds the stat and the skill. This replaces the arrays, the class st
 the Secondary Stats. Points never move, and unspent points are kept (book: 4 skill points at
 creation, 1 per level, and you may move 1 point). The Stats rule (update what uses a
 stat) is left out: it goes without saying.
+
+house-rule: Rank replaces the Key Stats (user ruling 2026-11-28): RANK is 2 at level 1 and
+increases by 1 at levels 5, 9, 13 and 17, the same curve as a Key Stat raised as far as it goes.
+Cards that said KEY say RANK (DC 10+RANK, 1d8+RANK HP...), so their values don't change. KEY
+rewarded putting every point in one stat; RANK only depends on your level. Class sheets name no
+Key Stats, and their box above the level table shows RANK (book: KEY is one of the class's Key
+Stats, which the class raises at levels 4, 8, 12, 16).
 
 interpretation: Starting equipment and gold are left out (user ruling 2026-11-26).
 

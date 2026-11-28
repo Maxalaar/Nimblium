@@ -6,7 +6,7 @@
     charges: 1,
     slots: 1,
     blocks: (
-      (kind: "active", cost: (actions(1), charge_cost(1)), effect: [Choose a #times(2, 2) area within 6 spaces. Each creature in it makes a #dc(10, stat: KEY) #WIL check. On a failure, it is #kw_frightened until the end of its next turn.]),
+      (kind: "active", cost: (actions(1), charge_cost(1)), effect: [Choose a #times(2, 2) area within 6 spaces. Each creature in it makes a #dc(10, stat: RANK) #WIL check. On a failure, it is #kw_frightened until the end of its next turn.]),
     ),
     reminder: (conditions.frightened,),
 )

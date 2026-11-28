@@ -6,7 +6,7 @@
     blocks: (
       (kind: "passive", name: "Size", effect: [You are Medium.]),
       (kind: "narrative", name: "Appearance", effect: [A tall humanoid dragon covered in hard scales, with a horned head and a heavy tail.]),
-      (kind: "active", name: "Fire Breath", cost: (actions(1),), limitation: per_encounter(1), effect: [Each creature in a Cone 3 makes a #DEX check against #dc(10, stat: KEY). If it fails, it takes #LVL+#KEY damage. If it succeeds, it takes half.]),
+      (kind: "active", name: "Fire Breath", cost: (actions(1),), limitation: per_encounter(1), effect: [Each creature in a Cone 3 makes a #DEX check against #dc(10, stat: RANK). If it fails, it takes #LVL+#RANK damage. If it succeeds, it takes half.]),
     ),
 )
 

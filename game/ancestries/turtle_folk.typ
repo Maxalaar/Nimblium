@@ -6,7 +6,7 @@
     blocks: (
       (kind: "passive", name: "Size", effect: [When you choose this ancestry, choose Small or Medium. You can't change it later.]),
       (kind: "narrative", name: "Appearance", effect: [A humanoid turtle with a thick shell on its back, or its rocky kin, made of stone.]),
-      (kind: "passive", name: "Shell", effect: [Your #defense increases by #KEY. Your #speed decreases by 1.]),
+      (kind: "passive", name: "Shell", effect: [Your #defense increases by #RANK. Your #speed decreases by 1.]),
     ),
 )
 

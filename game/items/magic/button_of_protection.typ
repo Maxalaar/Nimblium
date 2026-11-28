@@ -7,7 +7,7 @@
     charges: 1,
     slots: 1,
     blocks: (
-      (kind: "active", cost: (actions(1), charge_cost(1)), limitation: per_round(1), effect: [When a creature attacks you, it makes a #dc(10, stat: KEY) #WIL check. On a failure, its attack misses.]),
+      (kind: "active", cost: (actions(1), charge_cost(1)), limitation: per_round(1), effect: [When a creature attacks you, it makes a #dc(10, stat: RANK) #WIL check. On a failure, its attack misses.]),
     ),
 )
 

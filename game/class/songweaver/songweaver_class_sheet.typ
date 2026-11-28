@@ -8,7 +8,6 @@
   difficulty: 3,
   description: [An inspiring bard with a sharp tongue and a crowd of friends. The Songweaver lifts the spirits of their allies, mocks their enemies into mistakes and always has a song for the moment. You shine on every roll at the table, turning near misses into triumphs.],
   info: (
-    ("Key stats", [#WIL, #INT]),
     ("Vitality", [5 + #STR]),
     ("Armor", [Cloth, leather]),
   ),

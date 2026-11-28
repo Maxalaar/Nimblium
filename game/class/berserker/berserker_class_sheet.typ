@@ -10,7 +10,6 @@
   difficulty: 1,
   description: [Fury made flesh. The Berserker charges into the thick of the fight and stays there, trading blows up close while others keep their distance. The longer the battle rages, the more dangerous you become. It is a reckless way to fight, taking risks and pain to deal huge damage and trusting your toughness to carry you through.],
   info: (
-    ("Key stats", [#STR, #DEX]),
     ("Vitality", [7 + #STR]),
     ("Armor", [None]),
   ),

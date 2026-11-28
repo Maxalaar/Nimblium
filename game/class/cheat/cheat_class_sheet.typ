@@ -10,7 +10,6 @@
   difficulty: 1,
   description: [A sneaky, dirty fighter who never plays fair. You wait for an opening, then strike where it hurts the most. You rely on cunning more than strength, picking your moment instead of trading blows, and a single well-placed strike can end a fight.],
   info: (
-    ("Key stats", [#DEX, #INT]),
     ("Vitality", [4 + #STR]),
     ("Armor", [Cloth, leather]),
   ),

@@ -24,7 +24,7 @@ DEFINITION_REF = re.compile(r"#(keywords|conditions|passive_abilities)(\.\w+)+")
 
 # Forbidden in card text (content blocks and text fields).
 TEXT_RULES = [
-    (r"(?<![#\w])(STR|DEX|INT|WIL|KEY|LVL|HP|TotH)\b", "use #STR, #WIL, #HP..."),
+    (r"(?<![#\w])(STR|DEX|INT|WIL|RANK|LVL|HP|TotH)\b", "use #STR, #WIL, #HP..."),
     (r"\$times\$|×", "use #times(a, b)"),
     (r"(?<![#\w])[Ss]afe [Rr]est\b", "use #safe_rest (it reads Rest)"),
     (r"(?<![#\w])speed\b|\bSPD\b", "use #speed"),

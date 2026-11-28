@@ -10,7 +10,6 @@
   difficulty: 3,
   description: [A martial artist who has turned swiftness into a weapon. The Zephyr never stays still, darting across the battlefield with bare hands and supernatural agility. The faster you move, the harder you hit, and a turn spent standing still wastes your power.],
   info: (
-    ("Key stats", [#DEX, #STR]),
     ("Vitality", [4 + #STR]),
     ("Armor", [None]),
   ),

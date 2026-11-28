@@ -15,6 +15,12 @@ to a card, add or complete a line here.
   the game down. Choices never change, not even when you level up (changelog: you may change
   them on a level up): a new level only adds new choices. No card, and no Retrain activity
   during downtime.
+- **Rank replaces KEY** (user ruling 2026-11-28). RANK is 2 at level 1 and increases by 1 at
+  levels 5, 9, 13 and 17, the curve of a Key Stat raised as far as it goes. Cards that said KEY
+  say RANK, with the same values. KEY (one of the class's 2 Key Stats) rewarded putting every
+  point in one stat; RANK only depends on the level. Class sheets name no Key Stats, their box
+  above the level table shows RANK, and the hero sheet has a Rank box (where Initiative was) and
+  no KEY ticks. (`game/rules/adventure.typ`, Leveling up)
 - **No Initiative** (user ruling 2026-11-28). Each round, the heroes take their turns first, in
   the order they choose, then the creatures. Every hero starts a fight with 3 actions (book:
   1d20 + DEX gives 1, 2 or 3 actions for the first turn, and the heroes' order). A bonus to
@@ -33,7 +39,7 @@ to a card, add or complete a line here.
   50%. (`game/rules/adventure.typ`)
 - **No saves, one kind of check.** A check is 1d20 + the stat it names (plus the skill, if it names one), against the
   same DCs; there is no separate "skill check" and "stat check". An effect that the book
-  resolves with a save calls for a check by the affected creature, against the DC the card states (usually DC 10+KEY for an effect
+  resolves with a save calls for a check by the affected creature, against the DC the card states (usually DC 10+RANK for an effect
   a hero creates). Cards that said "skill checks" now say "checks", including the *Dirty Tricks* card ("change the
   result of one of your checks to 10+INT"), which now also covers stat checks. Classes have no advantaged or disadvantaged saves, and the class sheets have no
   Saves line. There is no "half on save" rule: each card says what a success does. (`game/rules/adventure.typ`)
@@ -227,10 +233,10 @@ to a card, add or complete a line here.
   and the skill (book: the skill already includes its stat). No stat arrays, no Secondary
   Stats, no stat increases at set levels on the class sheets (a box above their level
   table gives what every level brings: 10+Vitality HP, 5 stat points, 10 skill points and 2
-  magic items at level 1, then +Vitality HP, +1, +2, and +1 magic item at levels 5, 10, 15). Key Stats stay: they say which stat is KEY.
+  magic items at level 1, then +Vitality HP, +1, +2, and +1 magic item at levels 5, 10, 15). The box shows RANK too (see Rank).
   (`game/rules/adventure.typ`, `game/hero_sheet.typ`)
-- **No Hit Dice, no Field Rest.** Vitality (the class's value + STR; the classes with
-  STR as a Key Stat have 1 less than their old Hit Die value) replaces the Hit Die, gives the
+- **No Hit Dice, no Field Rest.** Vitality (the class's value + STR; the classes
+  built on STR have 1 less than their old Hit Die value) replaces the Hit Die, gives the
   HP per level and counts heals. The Safe Rest is the only rest. Cards that spent Hit
   Dice were rewritten (Healing Potion, Second Wind, Infuse Strength, Enduring Soul,
   Field Medic, Song of Rest, Impressive Form, Fiendish Boon, Mountainous Tenacity, Warm
@@ -253,24 +259,24 @@ to a card, add or complete a line here.
 - **Ancestries**: all 24 of the Core Rules, renamed "X-folk" (Bunbun is Rabbit-folk, Kobold is
   Lizard-folk, Celestial is Angel-folk...), with no Common/Exotic tiers and no language. Shape-folk
   (Changeling) is dropped. Balance pass (2026-11-27): one main trait per ancestry, passives use
-  fixed numbers (Dwarf-folk +2 Vitality, Giant-folk +1 STR; Turtle-folk +KEY Defense), and
+  fixed numbers (Dwarf-folk +2 Vitality, Giant-folk +1 STR; Turtle-folk +RANK Defense), and
   limited actives work 1/encounter for big effects, 2/encounter for small reactive ones; anything that
   restores HP is per Rest, so short fights can't be farmed (Angel-folk's Healing Light and Lizard-folk's
-  Regrowth 2/Rest; Orc-folk's Relentless 1/Rest, drops you to 3×KEY HP); KEY only scales
+  Regrowth 2/Rest; Orc-folk's Relentless 1/Rest, drops you to 3×RANK HP); RANK only scales
   their effect. Bull-folk charges (1/encounter): after 4 spaces of movement, a melee hit
-  deals LVL+KEY more damage and gives Knockback 2. Identity pass (2026-11-27): a bonus belongs to one ancestry
+  deals LVL+RANK more damage and gives Knockback 2. Identity pass (2026-11-27): a bonus belongs to one ancestry
   only (Vitality to Dwarf-folk, Defense to Turtle-folk, checks to
   Small-folk and Human-folk, a free move to Rabbit-folk); Angel-folk heals, Fiend-folk
   frightens, Goblin-folk swaps with an ally, Rat-folk moves through larger creatures,
-  Construct-folk overdrives (1 Wound for 2 actions), Lizard-folk heals itself (2×(LVL+KEY) HP,
+  Construct-folk overdrives (1 Wound for 2 actions), Lizard-folk heals itself (2×(LVL+RANK) HP,
   2/Rest). Every block of an ancestry card has a name. (`game/ancestries/`)
 - **Backgrounds** (user ruling 2026-11-28): not the book's backgrounds. A background is where
   you grew up, your social origin: Noble, Fallen, Soldier, Guard, Bureaucrat, Acolyte, Street
   Kid, Outlaw, Outlander, Laborer, Artisan, Mechanic, Merchant, Scholar, Nomad, Artist, Outcast,
   Captive, Uncanny. Each card has a clear name, a narrative block with no name (where you grew up, what you
   did, how you see the world: "To you, the world...") and one small effect tied to that origin,
-  mostly for combat: Noble +1 magic item, Fallen Grudge, Soldier +KEY damage next to an ally
-  and Outcast +KEY damage with no ally within 6 spaces, Guard a free Interpose, Bureaucrat
+  mostly for combat: Noble +1 magic item, Fallen Grudge, Soldier +RANK damage next to an ally
+  and Outcast +RANK damage with no ally within 6 spaces, Guard a free Interpose, Bureaucrat
   advantage on Influence with officials, Acolyte Last Rites (1/Rest), Street Kid Hide without
   Cover, Outlaw a free move (like Rabbit-folk's), Outlander ignores Difficult Terrain, Laborer
   +4 slots, Artisan ignores Defense once, Mechanic regains 1 charge (1/Rest), Merchant Quick
@@ -278,7 +284,7 @@ to a card, add or complete a line here.
   Bloodied, Uncanny forces a reroll of the Primary Die. (`game/backgrounds/`)
 - **Chaos Table** is public, on the Magic page (book: the GM's secret). The Control Table stays a
   card of the Invoker of Control. (`game/rules/magic.typ`)
-- **No default DC**: each card states the DC of the checks it calls for (usually DC 10+KEY); the
+- **No default DC**: each card states the DC of the checks it calls for (usually DC 10+RANK); the
   rules pages give no default. (`game/rules/adventure.typ`, `game/rules/magic.typ`)
 - **Success at a cost**: when a check fails, the GM chooses: a failure, or a success at a cost.
   (`game/rules/adventure.typ`)

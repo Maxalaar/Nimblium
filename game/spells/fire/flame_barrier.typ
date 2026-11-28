@@ -13,10 +13,10 @@
         per_round(1),
     ),
     reach: "1",
-    damage: [10+#KEY],
+    damage: [10+#RANK],
     effect: [You may cast this spell while Defending. This round, whenever you are attacked, each creature within Reach takes this spell's damage and becomes #kw_smoldering.],
     upcast: (
-        [It deals #KEY more damage.],
+        [It deals #RANK more damage.],
         [Its Reach increases by 1.],
     ),
     reminder: (conditions.smoldering,)

@@ -8,8 +8,6 @@
 // Labels of the cards' stat rows (templates/creat_*.typ), not the game terms.
 #let def_label = "DEF"
 #let spd_label = "SPD"
-// The KEY/Rest limit capsule.
-#let key_rest = per_safe_rest(KEY)
 
 // A list of abbreviations and what they mean.
 #let abbr(..rows) = values(columns: (17mm, 1fr), ..rows)
@@ -69,7 +67,7 @@
     [#DEX], [Dexterity, one of your 4 stats.],
     [#INT], [Intelligence, one of your 4 stats.],
     [#WIL], [Willpower, one of your 4 stats.],
-    [#KEY], [One of your Key Stats, the 2 stats your class sheet names.],
+    [#RANK], [Your rank, 2 at level 1 and 1 more at levels 5, 9, 13 and 17.],
     [#LVL], [Your level.],
     [#HP], [Hit points.],
     [DC], [The number a check must beat to succeed.],
@@ -101,7 +99,6 @@
     the points you spend. Unspent points are kept.],
     [Skill points], [10 + #times(2, "(" + LVL + " − 1)") − spent], [10 at level 1 and 2 more at each level.
     Take off the points you spend.],
-    [#KEY], none_formula, [Tick the 2 Key Stats your class sheet names.],
     [Stat], [Raising it to N costs N], [0 at first. Raising a stat by 1 costs as many stat
     points as its new value, so going from 2 to 3 costs 3.],
     [Skill], [Raising it to N costs N], [0 at first. Raising a skill by 1 costs as many skill
@@ -135,6 +132,8 @@
     combat ends.],
     [#defense], [#DEX + armor #def_label + shield #def_label], [Your #DEX, plus the #def_label
     of the armor and of the shield you wear.],
+    [Rank], [2, +1 at levels 5, 9, 13, 17], [Raise it when you reach one of these levels. Cards
+    write it #RANK.],
     [Speed], [6], [How many spaces you move. Some cards change it.],
     [Mana], [Your mana pool card], [Its max is on your class's mana pool card. Spend it on
     tiered spells. A #safe_rest brings it back.],
@@ -232,7 +231,6 @@
     [#tag_badge(wounds("X"))], [You gain that many Wounds to use it.],
     [#tag_badge(per_turn("X"))], [How many times you can use it per turn. X/Round,
     X/Encounter and X/Rest work the same way.],
-    [#tag_badge(key_rest)], [As many times as your #KEY between two #safe_rest periods.],
     [#tag_badge("AoE")], [It affects an area, and the Areas rule of the Combat page applies.],
     [#tag_badge("X Attacks")], [The number of attacks it makes.],
     [#tag_badge("Reach X")], [How far its attack reaches. A Range capsule works the same

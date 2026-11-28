@@ -5,7 +5,7 @@
     type: ("Background",),
     blocks: (
       (kind: "narrative", effect: [You grew up in barracks and camps, to the sound of drums and drill sergeants. You learned to march, to hold the line and to follow orders without a word. You have seen battles, and friends who never came home. To you, the world holds those you protect, those you fight, and the comrade at your side.]),
-      (kind: "passive", name: "Formation", effect: [While an ally is adjacent to you, your attacks deal #KEY more damage.]),
+      (kind: "passive", name: "Formation", effect: [While an ally is adjacent to you, your attacks deal #RANK more damage.]),
     ),
 )
 

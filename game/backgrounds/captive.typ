@@ -5,7 +5,7 @@
     type: ("Background",),
     blocks: (
       (kind: "narrative", effect: [You spent years in chains, as a slave, a prisoner or a gladiator. You learned to endure pain, hunger and humiliation without breaking. Someday you escaped, or someone set you free. To you, the world belongs to those who hold the keys, and freedom is worth any price.]),
-      (kind: "passive", name: "Pain Tolerance", limitation: per_encounter(1), effect: [When you become #kw_bloodied, you gain #LVL+#KEY temp #HP.]),
+      (kind: "passive", name: "Pain Tolerance", limitation: per_encounter(1), effect: [When you become #kw_bloodied, you gain #LVL+#RANK temp #HP.]),
     ),
     reminder: (conditions.bloodied,),
 )

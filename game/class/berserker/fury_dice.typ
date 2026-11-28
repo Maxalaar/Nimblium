@@ -8,7 +8,7 @@
     ),
     description:[
       • When you roll a Fury Die, roll the die shown in Levels and set it aside.\
-      • You can have up to #KEY Fury Dice at once.\
+      • You can have up to #RANK Fury Dice at once.\
       • You lose all your Fury Dice when you stop being #kw_raging.\
       • If you gain a Fury Die while you already have the maximum, roll it and choose which dice to keep.\
       • Whenever you make a #STR attack, you may add all your Fury Dice to its damage.

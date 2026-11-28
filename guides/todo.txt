@@ -21,5 +21,5 @@ refers to them.
   Minor, Major and Epic Boons (Game Master's Guide p.23) have no cards, and the class sheets no
   longer show the level 19 Epic Boon (that level gives nothing). A first idea, kept for later:
   Epic Boons should be stronger than an ancestry trait at level 19 (an effect every round, a
-  value that grows with LVL or KEY, or a radical effect), then the level 20 capstones checked
+  value that grows with LVL or RANK, or a radical effect), then the level 20 capstones checked
   against them.
